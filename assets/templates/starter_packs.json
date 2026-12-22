@@ -1,0 +1,546 @@
+{
+  "packs": [
+    {
+      "id": "ssc_cgl_2027",
+      "name": "SSC CGL 2027 Full-Time (7–9 h)",
+      "description": "4 pillars, 15 daily habits, 5 syllabus subjects, 6 big lifts, and full day + night study blocks.",
+      "suggestedRolloverHour": 6,
+      "examGoal": {
+        "examName": "SSC CGL 2027 (Placeholder Date)",
+        "examDate": "2027-05-15",
+        "dailyStudyHoursGoal": 8.0,
+        "nightStudyHoursGoal": 3.5
+      },
+      "pillars": [
+        {"key": "ssc_core", "name": "SSC Core", "colorValue": 4283385573, "iconKey": "study", "weight": 1.5},
+        {"key": "gym_body", "name": "Gym & Body", "colorValue": 4279286145, "iconKey": "gym", "weight": 1.0},
+        {"key": "night_study", "name": "Night Study", "colorValue": 4287250678, "iconKey": "moon", "weight": 1.25},
+        {"key": "mind_sleep", "name": "Mind & Sleep", "colorValue": 4278629332, "iconKey": "sleep", "weight": 1.0}
+      ],
+      "habits": [
+        {"name": "Quant practice 50+ PYQs", "pillarKey": "ssc_core", "iconKey": "study", "colorValue": 4283385573, "mode": "count", "target": 50, "unit": "PYQs", "monthlyGoalDays": 28, "quickIncrements": [10, 25]},
+        {"name": "Reasoning speed set (25-50 Qs)", "pillarKey": "ssc_core", "iconKey": "bolt", "colorValue": 4283385573, "mode": "count", "target": 25, "unit": "Qs", "monthlyGoalDays": 26, "quickIncrements": [5, 10]},
+        {"name": "English vocab & grammar", "pillarKey": "ssc_core", "iconKey": "book", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 30},
+        {"name": "GS static GK + current affairs", "pillarKey": "ssc_core", "iconKey": "analytics", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 28},
+        {"name": "Mock test / error notebook review", "pillarKey": "ssc_core", "iconKey": "target", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 20},
+        {"name": "Gym workout", "pillarKey": "gym_body", "iconKey": "gym", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "monthlyGoalDays": 24},
+        {"name": "Protein target 135 g", "pillarKey": "gym_body", "iconKey": "food", "colorValue": 4279286145, "mode": "measurement", "target": 135, "unit": "g", "monthlyGoalDays": 26},
+        {"name": "Hydration 3.5 L + creatine", "pillarKey": "gym_body", "iconKey": "water", "colorValue": 4279286145, "mode": "measurement", "target": 3.5, "unit": "L", "monthlyGoalDays": 30},
+        {"name": "10k steps / cardio finisher", "pillarKey": "gym_body", "iconKey": "walk", "colorValue": 4279286145, "mode": "count", "target": 10000, "unit": "steps", "monthlyGoalDays": 24, "quickIncrements": [1000, 2500]},
+        {"name": "Night block 1 deep revision", "pillarKey": "night_study", "iconKey": "moon", "colorValue": 4287250678, "mode": "timeRange", "target": 2.0, "unit": "h", "monthlyGoalDays": 28},
+        {"name": "Night block 2 PYQ sprint", "pillarKey": "night_study", "iconKey": "pomodoro", "colorValue": 4287250678, "mode": "pomodoro", "target": 3, "unit": "cycles", "monthlyGoalDays": 26},
+        {"name": "Phone outside room / DND", "pillarKey": "night_study", "iconKey": "phone_off", "colorValue": 4287250678, "mode": "checkbox", "target": 1, "monthlyGoalDays": 28},
+        {"name": "Plan tomorrow's top 3 tasks", "pillarKey": "night_study", "iconKey": "list", "colorValue": 4287250678, "mode": "checklist", "target": 3, "monthlyGoalDays": 30, "checklist": ["Top 1 priority", "Top 2 priority", "Top 3 priority"]},
+        {"name": "Clean eating (zero late-night junk)", "pillarKey": "mind_sleep", "iconKey": "food", "colorValue": 4278629332, "mode": "quit", "target": 1, "monthlyGoalDays": 26},
+        {"name": "7+ hours quality sleep window", "pillarKey": "mind_sleep", "iconKey": "sleep", "colorValue": 4278629332, "mode": "measurement", "target": 7.0, "unit": "h", "monthlyGoalDays": 28}
+      ],
+      "subjects": [
+        {"name": "Quant", "colorValue": 4282101494, "annualHourGoal": 900, "monthlyHourGoal": 75},
+        {"name": "Reasoning", "colorValue": 4287250678, "annualHourGoal": 420, "monthlyHourGoal": 35},
+        {"name": "English", "colorValue": 4279286145, "annualHourGoal": 540, "monthlyHourGoal": 45},
+        {"name": "GS / GK", "colorValue": 4294311435, "annualHourGoal": 600, "monthlyHourGoal": 50},
+        {"name": "Mocks & Analysis", "colorValue": 4293870660, "annualHourGoal": 480, "monthlyHourGoal": 40}
+      ],
+      "exercises": [
+        {"name": "Bench Press", "startKg": 75, "goal1Rm": 105},
+        {"name": "Back Squat", "startKg": 95, "goal1Rm": 140},
+        {"name": "Deadlift", "startKg": 125, "goal1Rm": 175},
+        {"name": "Overhead Press", "startKg": 47.5, "goal1Rm": 75},
+        {"name": "Weighted Pull-Ups", "startKg": 75, "goal1Rm": 115},
+        {"name": "Barbell Row", "startKg": 65, "goal1Rm": 105}
+      ],
+      "timeBlocks": [
+        {"startMinutes": 600, "endMinutes": 720, "title": "Day block 1", "ruleText": "Quant concepts & PYQs"},
+        {"startMinutes": 870, "endMinutes": 990, "title": "Day block 2", "ruleText": "Reasoning & English"},
+        {"startMinutes": 1095, "endMinutes": 1170, "title": "Gym", "ruleText": "Progressive overload"},
+        {"startMinutes": 1185, "endMinutes": 1230, "title": "Post-gym meal", "ruleText": "45g+ protein, no screen"},
+        {"startMinutes": 1290, "endMinutes": 1410, "title": "Night block 1", "ruleText": "Deep revision, DND"},
+        {"startMinutes": 1410, "endMinutes": 1425, "title": "Reset break", "ruleText": "Stretch & hydrate"},
+        {"startMinutes": 1425, "endMinutes": 90, "title": "Night block 2", "ruleText": "PYQ sprint"},
+        {"startMinutes": 90, "endMinutes": 110, "title": "Write top-3 plan", "ruleText": "Tomorrow's priorities"},
+        {"startMinutes": 120, "endMinutes": 540, "title": "Sleep", "ruleText": "7h recovery window"}
+      ]
+    },
+    {
+      "id": "ssc_cgl_working",
+      "name": "SSC CGL Working (3–4 h)",
+      "description": "For working aspirants: 3h weekday study, 6h weekend, commute CA & Sunday mock.",
+      "habits": [
+        {"name": "Quant PYQs", "iconKey": "study", "colorValue": 4283385573, "mode": "count", "target": 30, "unit": "PYQs", "monthlyGoalDays": 26, "quickIncrements": [5, 10]},
+        {"name": "Reasoning set", "iconKey": "bolt", "colorValue": 4283385573, "mode": "count", "target": 25, "unit": "Qs", "monthlyGoalDays": 24, "quickIncrements": [5, 10]},
+        {"name": "English vocab and grammar", "iconKey": "book", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 28},
+        {"name": "Current affairs on commute", "iconKey": "analytics", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 26},
+        {"name": "Sunday full mock and review", "iconKey": "target", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1},
+        {"name": "Weekday study (3 h)", "iconKey": "timer", "colorValue": 4287250678, "mode": "timeRange", "target": 3.0, "unit": "h", "monthlyGoalDays": 22}
+      ]
+    },
+    {
+      "id": "ssc_cgl_beginner",
+      "name": "SSC CGL Beginner (First 90 Days, 4–5 h)",
+      "description": "Concept foundation, tables/squares drill, topic-wise questions & weekly sectional test.",
+      "habits": [
+        {"name": "Concept lesson (Quant & English)", "iconKey": "book", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 26},
+        {"name": "Tables, squares and cubes drill", "iconKey": "timer", "colorValue": 4282101494, "mode": "timer", "target": 600, "unit": "sec", "monthlyGoalDays": 28},
+        {"name": "Topic-wise questions", "iconKey": "study", "colorValue": 4283385573, "mode": "count", "target": 40, "unit": "Qs", "monthlyGoalDays": 26, "quickIncrements": [10, 20]},
+        {"name": "Static GK notes", "iconKey": "journal", "colorValue": 4294311435, "mode": "checkbox", "target": 1, "monthlyGoalDays": 24},
+        {"name": "Sectional test", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "ssc_chsl",
+      "name": "SSC CHSL (5–6 h)",
+      "description": "Quant, Reasoning, English, GS/CA, typing practice & 3x/week mocks.",
+      "habits": [
+        {"name": "Quant practice", "iconKey": "study", "colorValue": 4283385573, "mode": "count", "target": 40, "unit": "Qs", "monthlyGoalDays": 26, "quickIncrements": [10, 20]},
+        {"name": "Reasoning practice", "iconKey": "bolt", "colorValue": 4283385573, "mode": "count", "target": 40, "unit": "Qs", "monthlyGoalDays": 24, "quickIncrements": [10, 20]},
+        {"name": "English passage and vocab", "iconKey": "book", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 28},
+        {"name": "GS and current affairs", "iconKey": "analytics", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 26},
+        {"name": "Typing practice (20 min)", "iconKey": "timer", "colorValue": 4279286145, "mode": "timer", "target": 1200, "unit": "sec", "monthlyGoalDays": 26},
+        {"name": "Mock and error notebook", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3}
+      ]
+    },
+    {
+      "id": "ssc_revision_sprint",
+      "name": "SSC Revision Sprint (Last 45 Days)",
+      "description": "Real-slot full mocks, 1.5h analysis, weak-topic repair & zero new topics.",
+      "habits": [
+        {"name": "Full mock at real exam time", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "monthlyGoalDays": 20},
+        {"name": "Mock analysis (1.5 h)", "iconKey": "analytics", "colorValue": 4283385573, "mode": "timeRange", "target": 1.5, "unit": "h", "monthlyGoalDays": 20},
+        {"name": "Weak topic repair", "iconKey": "pomodoro", "colorValue": 4287250678, "mode": "pomodoro", "target": 3, "unit": "cycles", "monthlyGoalDays": 26},
+        {"name": "Formula, vocab & GK revision", "iconKey": "list", "colorValue": 4283385573, "mode": "checklist", "target": 3, "monthlyGoalDays": 30, "checklist": ["Formulas", "Vocab", "Static GK"]},
+        {"name": "New topics started (max 0)", "iconKey": "dnd", "colorValue": 4293870660, "mode": "limit", "target": 0, "unit": "topics", "monthlyGoalDays": 30}
+      ]
+    },
+    {
+      "id": "neet_class_11_12",
+      "name": "NEET Class 11–12",
+      "description": "NCERT Biology, Physics numericals, Chemistry, same-day revision & weekly test.",
+      "examGoal": {"examName": "NEET UG 2027 (Expected)", "examDate": "2027-05-02", "dailyStudyHoursGoal": 5.5, "nightStudyHoursGoal": 2.5},
+      "habits": [
+        {"name": "NCERT Biology pages", "iconKey": "book", "colorValue": 4279286145, "mode": "count", "target": 10, "unit": "pages", "monthlyGoalDays": 26, "quickIncrements": [2, 5]},
+        {"name": "Physics numericals", "iconKey": "study", "colorValue": 4283385573, "mode": "count", "target": 25, "unit": "Qs", "monthlyGoalDays": 24, "quickIncrements": [5, 10]},
+        {"name": "Chemistry questions", "iconKey": "bolt", "colorValue": 4287250678, "mode": "count", "target": 25, "unit": "Qs", "monthlyGoalDays": 24, "quickIncrements": [5, 10]},
+        {"name": "School topic revised same day", "iconKey": "check", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "monthlyGoalDays": 24},
+        {"name": "Weekly test", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "neet_dropper",
+      "name": "NEET Dropper (8–10 h)",
+      "description": "High-volume NCERT Bio, MCQs, Physics, Chemistry, 2x/week mocks & error log.",
+      "examGoal": {"examName": "NEET UG 2027 (Expected)", "examDate": "2027-05-02", "dailyStudyHoursGoal": 9.0, "nightStudyHoursGoal": 3.0},
+      "habits": [
+        {"name": "NCERT Biology", "iconKey": "book", "colorValue": 4279286145, "mode": "count", "target": 20, "unit": "pages", "monthlyGoalDays": 28, "quickIncrements": [5, 10]},
+        {"name": "Biology MCQs", "iconKey": "study", "colorValue": 4279286145, "mode": "count", "target": 90, "unit": "MCQs", "monthlyGoalDays": 26, "quickIncrements": [15, 30]},
+        {"name": "Physics questions", "iconKey": "bolt", "colorValue": 4283385573, "mode": "count", "target": 45, "unit": "Qs", "monthlyGoalDays": 26, "quickIncrements": [10, 15]},
+        {"name": "Chemistry questions", "iconKey": "analytics", "colorValue": 4287250678, "mode": "count", "target": 45, "unit": "Qs", "monthlyGoalDays": 26, "quickIncrements": [10, 15]},
+        {"name": "Full mock (14:00–17:00)", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 2},
+        {"name": "Error log", "iconKey": "journal", "colorValue": 4283385573, "mode": "text", "target": 1, "monthlyGoalDays": 26}
+      ]
+    },
+    {
+      "id": "jee_class_11_12",
+      "name": "JEE Class 11–12",
+      "description": "Maths & Physics problems, Chemistry NCERT, formula sheet & weekly chapter test.",
+      "examGoal": {"examName": "JEE Main 2027 Session 1", "examDate": "2027-01-20", "dailyStudyHoursGoal": 5.5, "nightStudyHoursGoal": 2.5},
+      "habits": [
+        {"name": "Maths problems", "iconKey": "study", "colorValue": 4283385573, "mode": "count", "target": 30, "unit": "problems", "monthlyGoalDays": 26, "quickIncrements": [5, 10]},
+        {"name": "Physics problems", "iconKey": "bolt", "colorValue": 4282101494, "mode": "count", "target": 20, "unit": "problems", "monthlyGoalDays": 24, "quickIncrements": [5, 10]},
+        {"name": "Chemistry NCERT & questions", "iconKey": "book", "colorValue": 4287250678, "mode": "checkbox", "target": 1, "monthlyGoalDays": 26},
+        {"name": "Formula sheet", "iconKey": "journal", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "monthlyGoalDays": 28},
+        {"name": "Chapter test", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "jee_dropper",
+      "name": "JEE Dropper (8–10 h)",
+      "description": "3h Maths, 3h Physics, 2.5h Chemistry, 50 PYQs & 2x/week mock + analysis.",
+      "examGoal": {"examName": "JEE Main 2027 Session 2", "examDate": "2027-04-02", "dailyStudyHoursGoal": 9.0, "nightStudyHoursGoal": 3.0},
+      "habits": [
+        {"name": "Maths study block", "iconKey": "study", "colorValue": 4283385573, "mode": "timeRange", "target": 3.0, "unit": "h", "monthlyGoalDays": 26},
+        {"name": "Physics study block", "iconKey": "bolt", "colorValue": 4282101494, "mode": "timeRange", "target": 3.0, "unit": "h", "monthlyGoalDays": 26},
+        {"name": "Chemistry study block", "iconKey": "book", "colorValue": 4287250678, "mode": "timeRange", "target": 2.5, "unit": "h", "monthlyGoalDays": 26},
+        {"name": "JEE PYQs", "iconKey": "target", "colorValue": 4279286145, "mode": "count", "target": 50, "unit": "PYQs", "monthlyGoalDays": 26, "quickIncrements": [10, 25]},
+        {"name": "Mock and analysis", "iconKey": "analytics", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 2}
+      ]
+    },
+    {
+      "id": "boards_plus_entrance",
+      "name": "Boards + Entrance (Jan–Mar)",
+      "description": "Balance written board answers, sample papers, entrance MCQs & 8h sleep.",
+      "habits": [
+        {"name": "Board written answers", "iconKey": "journal", "colorValue": 4283385573, "mode": "count", "target": 5, "unit": "answers", "monthlyGoalDays": 24, "quickIncrements": [1, 2]},
+        {"name": "Sample paper", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3},
+        {"name": "Entrance MCQs", "iconKey": "bolt", "colorValue": 4282101494, "mode": "count", "target": 30, "unit": "MCQs", "monthlyGoalDays": 24, "quickIncrements": [10, 15]},
+        {"name": "Sleep 8 h", "iconKey": "sleep", "colorValue": 4278629332, "mode": "measurement", "target": 8.0, "unit": "h", "monthlyGoalDays": 30}
+      ]
+    },
+    {
+      "id": "gate_final_year",
+      "name": "GATE Final Year (4–6 h)",
+      "description": "Core subject pomodoros, PYQs, Engg Maths, General Aptitude & short notes.",
+      "examGoal": {"examName": "GATE 2027", "examDate": "2027-02-06", "dailyStudyHoursGoal": 5.0, "nightStudyHoursGoal": 2.0},
+      "habits": [
+        {"name": "Core subject", "iconKey": "pomodoro", "colorValue": 4283385573, "mode": "pomodoro", "target": 4, "unit": "cycles", "monthlyGoalDays": 26},
+        {"name": "GATE PYQs", "iconKey": "study", "colorValue": 4282101494, "mode": "count", "target": 30, "unit": "PYQs", "monthlyGoalDays": 26, "quickIncrements": [5, 10]},
+        {"name": "Engineering maths", "iconKey": "analytics", "colorValue": 4287250678, "mode": "checkbox", "target": 1, "monthlyGoalDays": 20},
+        {"name": "General aptitude", "iconKey": "bolt", "colorValue": 4279286145, "mode": "count", "target": 10, "unit": "Qs", "monthlyGoalDays": 20, "quickIncrements": [5]},
+        {"name": "Short notes", "iconKey": "journal", "colorValue": 4294311435, "mode": "checkbox", "target": 1, "monthlyGoalDays": 24}
+      ]
+    },
+    {
+      "id": "gate_working",
+      "name": "GATE Working (3h Weekdays, 7h Weekends)",
+      "description": "One topic 2h, 15 PYQs, commute formula recall & weekend mock.",
+      "examGoal": {"examName": "GATE 2027", "examDate": "2027-02-06", "dailyStudyHoursGoal": 3.5, "nightStudyHoursGoal": 2.0},
+      "habits": [
+        {"name": "One topic block (2 h)", "iconKey": "timeRange", "colorValue": 4283385573, "mode": "timeRange", "target": 2.0, "unit": "h", "monthlyGoalDays": 22},
+        {"name": "GATE PYQs", "iconKey": "study", "colorValue": 4282101494, "mode": "count", "target": 15, "unit": "PYQs", "monthlyGoalDays": 24, "quickIncrements": [5]},
+        {"name": "Formula recall on commute", "iconKey": "bolt", "colorValue": 4287250678, "mode": "checkbox", "target": 1, "monthlyGoalDays": 24},
+        {"name": "Weekend mock", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "gate_sprint",
+      "name": "GATE Final Sprint",
+      "description": "3x/week real-slot full mocks, 2h analysis, short-note revision & virtual calculator.",
+      "examGoal": {"examName": "GATE 2027", "examDate": "2027-02-06", "dailyStudyHoursGoal": 6.0, "nightStudyHoursGoal": 2.5},
+      "habits": [
+        {"name": "Full mock in real slot", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3},
+        {"name": "Mock analysis (2 h)", "iconKey": "analytics", "colorValue": 4283385573, "mode": "timeRange", "target": 2.0, "unit": "h", "monthlyGoalDays": 12},
+        {"name": "Short-note revision (3 subjects)", "iconKey": "list", "colorValue": 4287250678, "mode": "checklist", "target": 3, "monthlyGoalDays": 30, "checklist": ["Subject 1", "Subject 2", "Subject 3"]},
+        {"name": "Virtual calculator practice", "iconKey": "bolt", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "monthlyGoalDays": 20}
+      ]
+    },
+    {
+      "id": "banking_po_clerk",
+      "name": "Banking PO / Clerk",
+      "description": "Speed maths, 5 puzzle sets, 3 reading passages, banking awareness & sectional mock.",
+      "habits": [
+        {"name": "Speed maths (15 min)", "iconKey": "timer", "colorValue": 4283385573, "mode": "timer", "target": 900, "unit": "sec"},
+        {"name": "Puzzle sets", "iconKey": "bolt", "colorValue": 4287250678, "mode": "count", "target": 5, "unit": "sets", "quickIncrements": [1, 2]},
+        {"name": "Reading passages", "iconKey": "book", "colorValue": 4282101494, "mode": "count", "target": 3, "unit": "passages", "quickIncrements": [1]},
+        {"name": "Banking awareness", "iconKey": "analytics", "colorValue": 4294311435, "mode": "checkbox", "target": 1},
+        {"name": "Sectional mock", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "railway",
+      "name": "Railway Exams",
+      "description": "40 maths, 40 reasoning, general science, current affairs & 3 mocks a week.",
+      "habits": [
+        {"name": "Maths questions", "iconKey": "study", "colorValue": 4283385573, "mode": "count", "target": 40, "unit": "Qs", "quickIncrements": [10, 20]},
+        {"name": "Reasoning questions", "iconKey": "bolt", "colorValue": 4287250678, "mode": "count", "target": 40, "unit": "Qs", "quickIncrements": [10, 20]},
+        {"name": "General science", "iconKey": "book", "colorValue": 4279286145, "mode": "checkbox", "target": 1},
+        {"name": "Current affairs", "iconKey": "analytics", "colorValue": 4294311435, "mode": "checkbox", "target": 1},
+        {"name": "Mock test (3x/week)", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3}
+      ]
+    },
+    {
+      "id": "upsc",
+      "name": "UPSC CSE",
+      "description": "Newspaper 1h, Optional 2h, GS 3h, 2 written answers & weekly revision.",
+      "habits": [
+        {"name": "Newspaper (1 h)", "iconKey": "book", "colorValue": 4282101494, "mode": "timeRange", "target": 1.0, "unit": "h"},
+        {"name": "Optional subject (2 h)", "iconKey": "study", "colorValue": 4283385573, "mode": "timeRange", "target": 2.0, "unit": "h"},
+        {"name": "GS study (3 h)", "iconKey": "analytics", "colorValue": 4287250678, "mode": "timeRange", "target": 3.0, "unit": "h"},
+        {"name": "Written answers", "iconKey": "journal", "colorValue": 4279286145, "mode": "count", "target": 2, "unit": "answers", "quickIncrements": [1]},
+        {"name": "Weekly revision", "iconKey": "target", "colorValue": 4294311435, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "cat_mba",
+      "name": "CAT / MBA",
+      "description": "2 LRDI sets, 20 Quant, 3 reading passages & weekly mock + analysis.",
+      "habits": [
+        {"name": "LRDI sets", "iconKey": "bolt", "colorValue": 4287250678, "mode": "count", "target": 2, "unit": "sets", "quickIncrements": [1]},
+        {"name": "Quant questions", "iconKey": "study", "colorValue": 4283385573, "mode": "count", "target": 20, "unit": "Qs", "quickIncrements": [5, 10]},
+        {"name": "Reading passages", "iconKey": "book", "colorValue": 4282101494, "mode": "count", "target": 3, "unit": "passages", "quickIncrements": [1]},
+        {"name": "Mock & analysis (weekly)", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "state_psc_teaching",
+      "name": "State PSC & Teaching",
+      "description": "State GK, subject/pedagogy, 30 MCQs & current affairs.",
+      "habits": [
+        {"name": "State GK", "iconKey": "book", "colorValue": 4283385573, "mode": "checkbox", "target": 1},
+        {"name": "Subject / Pedagogy", "iconKey": "study", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "MCQs practice", "iconKey": "target", "colorValue": 4279286145, "mode": "count", "target": 30, "unit": "MCQs", "quickIncrements": [10, 15]},
+        {"name": "Current affairs", "iconKey": "analytics", "colorValue": 4294311435, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "school_6_10",
+      "name": "School (Classes 6–10)",
+      "description": "Homework, 20-min reading, revise one topic, outdoor play 45m, pack bag & 9h sleep.",
+      "habits": [
+        {"name": "Homework", "iconKey": "study", "colorValue": 4283385573, "mode": "checkbox", "target": 1},
+        {"name": "Read 20 min", "iconKey": "book", "colorValue": 4282101494, "mode": "timer", "target": 1200, "unit": "sec"},
+        {"name": "Revise one topic", "iconKey": "bolt", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "Outdoor play 45 min", "iconKey": "walk", "colorValue": 4279286145, "mode": "timer", "target": 2700, "unit": "sec"},
+        {"name": "Pack school bag", "iconKey": "home", "colorValue": 4294311435, "mode": "checkbox", "target": 1},
+        {"name": "Sleep 9 h", "iconKey": "sleep", "colorValue": 4278629332, "mode": "measurement", "target": 9.0, "unit": "h"}
+      ]
+    },
+    {
+      "id": "college_semester",
+      "name": "College Semester",
+      "description": "Attend classes, review notes 30m, 1h assignment, 1h skill & weekly plan.",
+      "habits": [
+        {"name": "Attend classes", "iconKey": "study", "colorValue": 4283385573, "mode": "checkbox", "target": 1},
+        {"name": "Review notes 30 min", "iconKey": "book", "colorValue": 4282101494, "mode": "timer", "target": 1800, "unit": "sec"},
+        {"name": "Assignment 1 h", "iconKey": "journal", "colorValue": 4287250678, "mode": "timeRange", "target": 1.0, "unit": "h"},
+        {"name": "Skill building 1 h", "iconKey": "bolt", "colorValue": 4279286145, "mode": "timeRange", "target": 1.0, "unit": "h"},
+        {"name": "Weekly plan", "iconKey": "list", "colorValue": 4294311435, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "college_exam_week",
+      "name": "College Exam Week",
+      "description": "6 pomodoros, one past paper, active recall without notes & 7.5h sleep.",
+      "habits": [
+        {"name": "6 study pomodoros", "iconKey": "pomodoro", "colorValue": 4283385573, "mode": "pomodoro", "target": 6, "unit": "cycles"},
+        {"name": "One past paper", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1},
+        {"name": "Recall without notes", "iconKey": "mind", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "Sleep 7.5 h", "iconKey": "sleep", "colorValue": 4278629332, "mode": "measurement", "target": 7.5, "unit": "h"}
+      ]
+    },
+    {
+      "id": "coding_placement",
+      "name": "Coding & Placement",
+      "description": "2 DSA problems, 1h project, 1 CS core topic & weekly mock interview.",
+      "habits": [
+        {"name": "DSA problems", "iconKey": "bolt", "colorValue": 4283385573, "mode": "count", "target": 2, "unit": "problems", "quickIncrements": [1]},
+        {"name": "Project work 1 h", "iconKey": "study", "colorValue": 4282101494, "mode": "timeRange", "target": 1.0, "unit": "h"},
+        {"name": "One CS core topic", "iconKey": "book", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "Weekly mock interview", "iconKey": "target", "colorValue": 4293870660, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "language_learner",
+      "name": "Language Learner",
+      "description": "20 flashcards, listen 20 min, speak 10 min & write 5 sentences.",
+      "habits": [
+        {"name": "Flashcards", "iconKey": "book", "colorValue": 4283385573, "mode": "count", "target": 20, "unit": "cards", "quickIncrements": [5, 10]},
+        {"name": "Listen 20 min", "iconKey": "timer", "colorValue": 4282101494, "mode": "timer", "target": 1200, "unit": "sec"},
+        {"name": "Speak 10 min", "iconKey": "timer", "colorValue": 4279286145, "mode": "timer", "target": 600, "unit": "sec"},
+        {"name": "Write 5 sentences", "iconKey": "journal", "colorValue": 4287250678, "mode": "count", "target": 5, "unit": "sentences", "quickIncrements": [1]}
+      ]
+    },
+    {
+      "id": "gym_beginner",
+      "name": "Gym Beginner (3x/week)",
+      "description": "Full body 3x/week, 7,000 steps, stretch, log lifts & 7–9h sleep.",
+      "habits": [
+        {"name": "Full body workout (3x/week)", "iconKey": "gym", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3},
+        {"name": "7,000 steps", "iconKey": "walk", "colorValue": 4282101494, "mode": "count", "target": 7000, "unit": "steps", "quickIncrements": [1000, 2000]},
+        {"name": "Stretch & mobility", "iconKey": "heart", "colorValue": 4283385573, "mode": "checkbox", "target": 1},
+        {"name": "Log lifts", "iconKey": "journal", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "Sleep 7–9 h", "iconKey": "sleep", "colorValue": 4278629332, "mode": "measurement", "target": 7.5, "unit": "h"}
+      ]
+    },
+    {
+      "id": "gym_muscle",
+      "name": "Gym Muscle & Strength (4–6x/week)",
+      "description": "Training 5x/week, own protein target, water, progressive overload log & 8h sleep.",
+      "habits": [
+        {"name": "Strength training (5x/week)", "iconKey": "gym", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 5},
+        {"name": "Protein target (editable)", "iconKey": "food", "colorValue": 4279286145, "mode": "measurement", "target": 100, "unit": "g"},
+        {"name": "Water intake", "iconKey": "water", "colorValue": 4278629332, "mode": "measurement", "target": 3.0, "unit": "L"},
+        {"name": "Progressive overload log", "iconKey": "journal", "colorValue": 4283385573, "mode": "checkbox", "target": 1},
+        {"name": "Sleep 8 h", "iconKey": "sleep", "colorValue": 4287250678, "mode": "measurement", "target": 8.0, "unit": "h"}
+      ]
+    },
+    {
+      "id": "gym_fat_loss",
+      "name": "Gym Fat Loss (3–4x/week)",
+      "description": "Strength 4x/week, 9,000 steps, vegetables with meals, protein & weekly check-in.",
+      "habits": [
+        {"name": "Strength workout (4x/week)", "iconKey": "gym", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 4},
+        {"name": "9,000 steps", "iconKey": "walk", "colorValue": 4282101494, "mode": "count", "target": 9000, "unit": "steps", "quickIncrements": [1000, 2500]},
+        {"name": "Vegetables with meals", "iconKey": "food", "colorValue": 4279286145, "mode": "checkbox", "target": 1},
+        {"name": "Protein target (editable)", "iconKey": "food", "colorValue": 4283385573, "mode": "measurement", "target": 100, "unit": "g"},
+        {"name": "Weekly check-in", "iconKey": "analytics", "colorValue": 4287250678, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "gym_maintain",
+      "name": "Gym Maintain (3x/week)",
+      "description": "Training 3x/week, 8,000 steps, mobility & hydration.",
+      "habits": [
+        {"name": "Gym workout (3x/week)", "iconKey": "gym", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3},
+        {"name": "8,000 steps", "iconKey": "walk", "colorValue": 4282101494, "mode": "count", "target": 8000, "unit": "steps", "quickIncrements": [1000, 2000]},
+        {"name": "Mobility 10 min", "iconKey": "timer", "colorValue": 4283385573, "mode": "timer", "target": 600, "unit": "sec"},
+        {"name": "Water intake", "iconKey": "water", "colorValue": 4278629332, "mode": "measurement", "target": 3.0, "unit": "L"}
+      ]
+    },
+    {
+      "id": "gym_student",
+      "name": "Gym Student (3x/week)",
+      "description": "Workout or 20-min home circuit, water & sleep.",
+      "habits": [
+        {"name": "Workout / 20-min home circuit", "iconKey": "gym", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3},
+        {"name": "Water intake", "iconKey": "water", "colorValue": 4278629332, "mode": "count", "target": 8, "unit": "glasses", "quickIncrements": [1, 2]},
+        {"name": "Sleep 7.5 h", "iconKey": "sleep", "colorValue": 4287250678, "mode": "measurement", "target": 7.5, "unit": "h"}
+      ]
+    },
+    {
+      "id": "runner",
+      "name": "Runner (3 Runs + 2 Strength)",
+      "description": "Easy runs, strength sessions, mobility & protected rest day.",
+      "habits": [
+        {"name": "Easy run (3x/week)", "iconKey": "walk", "colorValue": 4282101494, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3},
+        {"name": "Strength training (2x/week)", "iconKey": "gym", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 2},
+        {"name": "Mobility & foam roll", "iconKey": "heart", "colorValue": 4283385573, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "home_workout_yoga",
+      "name": "Home Workout & Yoga (4x/week)",
+      "description": "Yoga or bodyweight 25 min & breathing 5 min.",
+      "habits": [
+        {"name": "Yoga / bodyweight 25 min", "iconKey": "gym", "colorValue": 4279286145, "mode": "timer", "target": 1500, "unit": "sec", "scheduleKind": "timesPerWeek", "timesPerWeek": 4},
+        {"name": "Breathing 5 min", "iconKey": "mind", "colorValue": 4287250678, "mode": "timer", "target": 300, "unit": "sec"}
+      ]
+    },
+    {
+      "id": "office_worker",
+      "name": "Office Worker (9–6)",
+      "description": "Top 3 tasks, 2 focus blocks, lunch walk & shut-down note.",
+      "habits": [
+        {"name": "Top 3 tasks", "iconKey": "list", "colorValue": 4283385573, "mode": "checklist", "target": 3, "checklist": ["Task 1", "Task 2", "Task 3"]},
+        {"name": "2 focus blocks", "iconKey": "pomodoro", "colorValue": 4287250678, "mode": "pomodoro", "target": 2, "unit": "blocks"},
+        {"name": "Walk at lunch", "iconKey": "walk", "colorValue": 4279286145, "mode": "checkbox", "target": 1},
+        {"name": "Shut-down note", "iconKey": "journal", "colorValue": 4282101494, "mode": "text", "target": 1}
+      ]
+    },
+    {
+      "id": "developer_remote",
+      "name": "Developer / Remote Worker",
+      "description": "Deep work 2 x 50 min, screen breaks, commit/ship & fixed log-off.",
+      "habits": [
+        {"name": "Deep work (2 x 50 min)", "iconKey": "pomodoro", "colorValue": 4283385573, "mode": "pomodoro", "target": 2, "unit": "blocks"},
+        {"name": "Screen breaks", "iconKey": "heart", "colorValue": 4279286145, "mode": "checkbox", "target": 1},
+        {"name": "Commit or ship", "iconKey": "bolt", "colorValue": 4282101494, "mode": "checkbox", "target": 1},
+        {"name": "Fixed log-off", "iconKey": "dnd", "colorValue": 4287250678, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "shift_worker",
+      "name": "Shift Worker",
+      "description": "Protected 7h sleep, dark room, prepared meal & caffeine cut-off 6h before sleep.",
+      "habits": [
+        {"name": "Protected sleep 7 h", "iconKey": "sleep", "colorValue": 4278629332, "mode": "measurement", "target": 7.0, "unit": "h"},
+        {"name": "Dark room sleep prep", "iconKey": "moon", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "Prepared meal", "iconKey": "food", "colorValue": 4279286145, "mode": "checkbox", "target": 1},
+        {"name": "No caffeine 6h before sleep", "iconKey": "dnd", "colorValue": 4293870660, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "freelancer_creator",
+      "name": "Freelancer & Creator",
+      "description": "1 outreach, 2h creation, publish 3x/week & weekly invoices.",
+      "habits": [
+        {"name": "1 outreach", "iconKey": "bolt", "colorValue": 4283385573, "mode": "checkbox", "target": 1},
+        {"name": "Creation block 2 h", "iconKey": "timeRange", "colorValue": 4287250678, "mode": "timeRange", "target": 2.0, "unit": "h"},
+        {"name": "Publish (3x/week)", "iconKey": "target", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 3},
+        {"name": "Invoices weekly", "iconKey": "analytics", "colorValue": 4294311435, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "teacher",
+      "name": "Teacher",
+      "description": "Lesson prep 1h, marking block, own study 30m & voice rest.",
+      "habits": [
+        {"name": "Lesson prep 1 h", "iconKey": "book", "colorValue": 4283385573, "mode": "timeRange", "target": 1.0, "unit": "h"},
+        {"name": "Marking block", "iconKey": "study", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "Own study 30 min", "iconKey": "timer", "colorValue": 4279286145, "mode": "timer", "target": 1800, "unit": "sec"},
+        {"name": "Voice rest", "iconKey": "heart", "colorValue": 4293678233, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "homemaker_parent",
+      "name": "Homemaker & Parent",
+      "description": "Plan meals, 20-min tidy, quality time with child & 30 min for self.",
+      "habits": [
+        {"name": "Plan meals", "iconKey": "food", "colorValue": 4279286145, "mode": "checkbox", "target": 1},
+        {"name": "20-min tidy", "iconKey": "clean", "colorValue": 4283385573, "mode": "timer", "target": 1200, "unit": "sec"},
+        {"name": "Quality time with child", "iconKey": "heart", "colorValue": 4293678233, "mode": "checkbox", "target": 1},
+        {"name": "30 min for self", "iconKey": "mind", "colorValue": 4287250678, "mode": "timer", "target": 1800, "unit": "sec"}
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Senior Wellness",
+      "description": "Walk 20m, medicines checklist, water, call someone & memory game.",
+      "habits": [
+        {"name": "Walk 20 min", "iconKey": "walk", "colorValue": 4279286145, "mode": "timer", "target": 1200, "unit": "sec"},
+        {"name": "Medicines checklist", "iconKey": "list", "colorValue": 4293870660, "mode": "checklist", "target": 2, "checklist": ["Morning meds", "Evening meds"]},
+        {"name": "Water 6 glasses", "iconKey": "water", "colorValue": 4278629332, "mode": "count", "target": 6, "unit": "glasses", "quickIncrements": [1]},
+        {"name": "Call someone", "iconKey": "heart", "colorValue": 4293678233, "mode": "checkbox", "target": 1},
+        {"name": "Memory game", "iconKey": "mind", "colorValue": 4287250678, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "general_reset",
+      "name": "General Reset",
+      "description": "Make bed, water, 10-min stretch, read 10 pages & plan tomorrow.",
+      "habits": [
+        {"name": "Make bed", "iconKey": "home", "colorValue": 4279286145, "mode": "checkbox", "target": 1},
+        {"name": "Water 8 glasses", "iconKey": "water", "colorValue": 4278629332, "mode": "count", "target": 8, "unit": "glasses", "quickIncrements": [1, 2]},
+        {"name": "10-min stretch", "iconKey": "timer", "colorValue": 4283385573, "mode": "timer", "target": 600, "unit": "sec"},
+        {"name": "Read 10 pages", "iconKey": "book", "colorValue": 4282101494, "mode": "count", "target": 10, "unit": "pages", "quickIncrements": [5]},
+        {"name": "Plan tomorrow", "iconKey": "list", "colorValue": 4287250678, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "addon_focus",
+      "name": "Add-on: Focus",
+      "description": "Phone outside room & social media max 30 min.",
+      "habits": [
+        {"name": "Phone outside room", "iconKey": "phone_off", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "Social media <= 30 min", "iconKey": "dnd", "colorValue": 4293870660, "mode": "limit", "target": 30, "unit": "min"}
+      ]
+    },
+    {
+      "id": "addon_sleep",
+      "name": "Add-on: Sleep",
+      "description": "No phone in bed & fixed wake time.",
+      "habits": [
+        {"name": "No phone in bed", "iconKey": "dnd", "colorValue": 4287250678, "mode": "checkbox", "target": 1},
+        {"name": "Fixed wake time", "iconKey": "sleep", "colorValue": 4278629332, "mode": "checkbox", "target": 1}
+      ]
+    },
+    {
+      "id": "addon_mind",
+      "name": "Add-on: Mind",
+      "description": "Meditate 10 min, journal & gratitude.",
+      "habits": [
+        {"name": "Meditate 10 min", "iconKey": "mind", "colorValue": 4287250678, "mode": "timer", "target": 600, "unit": "sec"},
+        {"name": "Journal", "iconKey": "journal", "colorValue": 4283385573, "mode": "text", "target": 1},
+        {"name": "Gratitude", "iconKey": "heart", "colorValue": 4293678233, "mode": "text", "target": 1}
+      ]
+    },
+    {
+      "id": "addon_home",
+      "name": "Add-on: Home",
+      "description": "Tidy 2x/week, laundry weekly & budget check weekly.",
+      "habits": [
+        {"name": "Tidy (2x/week)", "iconKey": "clean", "colorValue": 4279286145, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 2},
+        {"name": "Laundry weekly", "iconKey": "home", "colorValue": 4283385573, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1},
+        {"name": "Budget check weekly", "iconKey": "analytics", "colorValue": 4294311435, "mode": "checkbox", "target": 1, "scheduleKind": "timesPerWeek", "timesPerWeek": 1}
+      ]
+    },
+    {
+      "id": "addon_low_day",
+      "name": "Add-on: Low-Day Minimums",
+      "description": "1 pomodoro, 10 questions & short walk to keep streaks alive on tough days.",
+      "habits": [
+        {"name": "1 focus pomodoro", "iconKey": "pomodoro", "colorValue": 4283385573, "mode": "pomodoro", "target": 1, "unit": "cycle"},
+        {"name": "10 practice questions", "iconKey": "study", "colorValue": 4282101494, "mode": "count", "target": 10, "unit": "Qs", "quickIncrements": [5]},
+        {"name": "Short walk", "iconKey": "walk", "colorValue": 4279286145, "mode": "checkbox", "target": 1}
+      ]
+    }
+  ]
+}
